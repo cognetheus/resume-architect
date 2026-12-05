@@ -124,3 +124,11 @@ beyond the existing `pypdf`.
 Do not commit actual candidate resumes, contact information, evidence ledgers, or employer research notes to this repository. Use local ignored work directories. Never fabricate performance metrics, project assignment, credentials, work authorization or technical ownership.
 
 This skill is guidance plus deterministic checks, **not a guarantee of ATS ranking, job eligibility, or independently verified employment history**.
+
+## Author
+
+Built and maintained by **Hassan Ali** ([Cognetheus](https://github.com/cognetheus)), Lead AI & Full Stack Engineer in Lahore, Pakistan.
+
+- Website: [cognetheus.dev](https://cognetheus.dev)
+- More of my AI agent and LLM work: [AI agent development](https://cognetheus.dev/expertise/ai-agent-development)
+- LinkedIn: [linkedin.com/in/cognetheus](https://linkedin.com/in/cognetheus)
